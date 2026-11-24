@@ -1,0 +1,19 @@
+info:
+  name: Get Member by name
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: http://localhost:8080/members/search/name?name=Alex
+  params:
+    - name: name
+      value: Alex
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

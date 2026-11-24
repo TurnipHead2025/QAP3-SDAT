@@ -1,0 +1,19 @@
+info:
+  name: Get Tourney by start date
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: http://localhost:8080/tournaments/search/start-date?startDate=2025-12-01
+  params:
+    - name: startDate
+      value: 2025-12-01
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -29,3 +29,6 @@ QAPInstructions.md
 QAPPlan.md
 CaptainsLog.txt
 
+# Local environment secrets
+.env
+

@@ -1,0 +1,24 @@
+info:
+  name: GET Tourney
+  type: http
+
+http:
+  method: GET
+  url: http://localhost:8080/tournaments
+  body:
+    type: json
+    data: |-
+      {
+        "startDate": "2025-12-01",
+        "endDate": "2025-12-03",
+        "location": "Sample Golf Course",
+        "entryFee": 75.00,
+        "cashPrizeAmount": 500.00
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

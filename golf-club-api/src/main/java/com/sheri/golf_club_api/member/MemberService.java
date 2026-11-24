@@ -26,4 +26,16 @@ public class MemberService {
     public Optional<Member> getMemberById(Long id) {
         return memberRepository.findById(id);
     }
+
+    public List<Member> searchByName(String name) {
+        return memberRepository.findByMemberNameContainingIgnoreCase(name);
+    }
+
+    public List<Member> searchByMembershipType(Member.MembershipType membershipType) {
+        return memberRepository.findByMembershipType(membershipType);
+    }
+
+    public List<Member> searchByPhone(String phone) {
+        return memberRepository.findByMemberPhone(phone);
+    }
 }
