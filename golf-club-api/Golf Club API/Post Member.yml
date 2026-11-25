@@ -1,0 +1,26 @@
+info:
+  name: Post Member
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/members
+  body:
+    type: json
+    data: |-
+      {
+        "memberName": "Alex Example",
+        "memberAddress": "1 Sample Street",
+        "memberEmail": "alex@example.com",
+        "memberPhone": "555-0100",
+        "memberStartDate": "2025-01-15",
+        "membershipType": "ANNUAL"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
